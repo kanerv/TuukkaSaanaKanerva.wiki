@@ -9,3 +9,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 ***
 
+28.1. Tuukka, Saana and Kanerva worked for x hours on the 2nd assignment.
