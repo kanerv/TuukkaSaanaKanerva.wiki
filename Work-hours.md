@@ -5,7 +5,7 @@ This is where we keep track of our working hours. Please follow the formatting b
     Date
     Number of hours
     Name of team member
-    A brief note on what you worked on
+    A brief note of what you worked on
 
 ***
 
