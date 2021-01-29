@@ -1,1 +1,1 @@
-29.1. 1.25 hours. Tuukka. Finished #10, #11, #12.
+29.1. 3.5 hours. Tuukka. Finished #10-13 and worked on #14.
