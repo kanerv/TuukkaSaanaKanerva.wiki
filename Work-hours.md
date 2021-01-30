@@ -17,4 +17,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 30.01. 3.25 hours. Tuukka. Finished #14, made search case insensitive and the interface more readable.
 
-30.1. 3 hours. Kanerva. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
+30.1. Kanerva worked for 3 hours. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
