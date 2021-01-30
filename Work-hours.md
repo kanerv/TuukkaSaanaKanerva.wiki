@@ -12,3 +12,7 @@ This is where we keep track of our working hours. Please follow the formatting b
 28.1. Tuukka, Saana and Kanerva worked for 3(?) hours on the 2nd assignment.
 
 28.1. Saana worked 1,5 hours on the steps 1 and 2 of the 2nd assignment.
+
+29.01. 3.5 hours. Tuukka. Finished #10-13 and worked on #14.
+
+30.01. 2.75 hours. Tuukka. Finished #14 and made the interface more readable.
