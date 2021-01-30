@@ -15,6 +15,6 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 29.01. 3.5 hours. Tuukka. Finished #10-13 and worked on #14.
 
-30.01. 3.25 hours. Tuukka. Finished #14, made search case insensitive and the interface more readable.
+30.01. 4.5 hours. Tuukka. Finished #14, made search case insensitive, added a progress bar and made the interface more readable.
 
 30.1. Kanerva worked for 3 hours. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
