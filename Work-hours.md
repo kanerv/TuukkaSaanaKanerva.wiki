@@ -19,4 +19,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 30.1. Kanerva worked for 3 hours. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
 
-1.2. Saana worked for 2 hours studying the code, issues and what has been done during the weekend as well as testing the program.
+1.2. Saana worked for 3,5 hours studying the code, issues and what has been done during the weekend as well as testing the program and #17.
