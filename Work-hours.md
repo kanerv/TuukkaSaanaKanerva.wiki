@@ -9,7 +9,7 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 ***
 
-28.1. Tuukka, Saana and Kanerva worked for 3(?) hours on the 2nd assignment.
+28.1. Tuukka, Saana and Kanerva worked for 3 hours on the 2nd assignment.
 
 28.1. Saana worked 1,5 hours on the steps 1 and 2 of the 2nd assignment.
 
@@ -20,3 +20,8 @@ This is where we keep track of our working hours. Please follow the formatting b
 30.1. Kanerva worked for 3 hours. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
 
 1.2. Saana worked for 3,5 hours studying the code, issues and what has been done during the weekend as well as testing the program and #17.
+
+4.2. Tuukka, Saana and Kanerva worked for 3 hours on the 3rd assignment.
+
+4.2. Saana worked for 2 hours on the 3rd assignment, trying to add a stemmer and make the program support multi-word searches but didn't succeed yet.
+
