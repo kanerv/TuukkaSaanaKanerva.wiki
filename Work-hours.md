@@ -13,9 +13,9 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 28.1. Saana worked 1,5 hours on the steps 1 and 2 of the 2nd assignment.
 
-29.01. 3.5 hours. Tuukka. Finished #10-13 and worked on #14.
+29.01. Tuukka worked 3.5 hours. Finished #10-13 and worked on #14.
 
-30.01. 4.5 hours. Tuukka. Finished #14, made search case insensitive, added a progress bar and made the interface more readable.
+30.01. Tuukka worked 4.5 hours. Finished #14, made search case insensitive, added a progress bar and made the interface more readable.
 
 30.1. Kanerva worked for 3 hours. Contributed mainly to #9 and #13, that is steps 2 and 6 of the 2nd assignment.
 
@@ -25,3 +25,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 4.2. Saana worked for 2 hours on the 3rd assignment, trying to add a stemmer and make the program support multi-word searches but didn't succeed yet.
 
+5.2. Tuukka worked 2 hours on #19, made a separate test app that has stem search.
