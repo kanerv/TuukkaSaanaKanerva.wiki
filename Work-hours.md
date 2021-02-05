@@ -26,3 +26,6 @@ This is where we keep track of our working hours. Please follow the formatting b
 4.2. Saana worked for 2 hours on the 3rd assignment, trying to add a stemmer and make the program support multi-word searches but didn't succeed yet.
 
 5.2. Tuukka worked 2 hours on #19, made a separate test app that has stem search.
+
+5.2. Saana worked for 2,5 hours mostly on #18 trying to make the program support multi-word phrases as search queries.
+
