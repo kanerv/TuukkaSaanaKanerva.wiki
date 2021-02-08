@@ -29,7 +29,7 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 5.2. Saana worked for 2,5 hours mostly on #18 trying to make the program support multi-word phrases as search queries.
 
-8.2. Tuukka worked 4.75 hours. Cleaned the headers from xml, added tag for stemmed words, and made the app to show a preview of the term in the document. Tried to incorporate stem search into main program and get the app to print full word results instead of stems without success.
+8.2. Tuukka worked 6 hours. Cleaned xml, added tag for stemmed words, made app show a preview of terms in context. Tried to incorporate stemming into main program and print full word results instead of stems. Troubleshooted the program with Saana and Kanerva.
 
 8.2. Kanerva worked for 2,5 hours. I studied the code done over the weekend and fixed the printing of headers aka issue #22.
 
