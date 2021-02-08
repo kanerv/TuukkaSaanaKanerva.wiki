@@ -29,3 +29,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 5.2. Saana worked for 2,5 hours mostly on #18 trying to make the program support multi-word phrases as search queries.
 
+8.2. Tuukka worked 1 hour. Cleaned the headers from xml markup and added a tag for stemmed words.
