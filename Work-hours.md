@@ -33,4 +33,4 @@ This is where we keep track of our working hours. Please follow the formatting b
 
 8.2. Kanerva worked for 2,5 hours. I studied the code done over the weekend and fixed the printing of headers aka issue #22.
 
-8.2. Saana worked for 3,5 hours. Added the stemmer to the relevance search program (issue #19), cleaned the code a bit etc.
+8.2. Saana worked for 3,5 hours. Added the stemmer to the relevance search program (issue #19), cleaned the code a bit.
