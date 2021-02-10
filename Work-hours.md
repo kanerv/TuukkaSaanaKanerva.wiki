@@ -36,3 +36,5 @@ This is where we keep track of our working hours. Please follow the formatting b
 8.2. Saana worked for 3,5 hours. Added the stemmer to the relevance search program (issue #19), cleaned the code a bit.
 
 8.2. Kanerva worked for 2,5 hours. I am missing a module, which was needed to run the stemmer made by my team members. I tried to download the module but failed miserably. Did a quick fix for the printing in issue #22.
+
+10.2. Saana worked for 20 min just to check the functioning of the program.
