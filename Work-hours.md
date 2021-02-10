@@ -38,3 +38,5 @@ This is where we keep track of our working hours. Please follow the formatting b
 8.2. Kanerva worked for 2,5 hours. I am missing a module, which was needed to run the stemmer made by my team members. I tried to download the module but failed miserably. Did a quick fix for the printing in issue #22.
 
 10.2. Saana worked for 20 min just to check the functioning of the program 'relevance.py' made for week 3 assignment.
+
+10.2. Tuukka worked for 0.75 hours. Fixed the issue of documents list changing after stem search. Cleaned the code a bit.
