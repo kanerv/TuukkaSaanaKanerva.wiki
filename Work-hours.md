@@ -42,3 +42,5 @@ This is where we keep track of our working hours. Please follow the formatting b
 10.2. Tuukka worked for 0.75 hours. Fixed the issue of documents list changing after stem search. Cleaned the code a bit.
 
 10.2. Kanerva worked for 3 hours. She added a very basic wildcard search function (issue #25), which is not perfect but works with simple queries, such as 'apple*'. 
+
+11.2. Tuukka, Saana and Kanerva worked for 5,75 hours on the week 4 assignment.
