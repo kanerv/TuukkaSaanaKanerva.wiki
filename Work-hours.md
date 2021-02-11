@@ -51,3 +51,5 @@ _week #3:_
 _week #4:_
 
 11.2. Tuukka, Saana and Kanerva worked for 5,75 hours on the week 4 assignment.
+
+11.2. Kanerva worked for 0,5 hours. She tried to fix the printing for issue #24, but did not succeed.
