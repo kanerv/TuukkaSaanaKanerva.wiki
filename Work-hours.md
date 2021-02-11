@@ -49,4 +49,5 @@ _week #3:_
 10.2. Kanerva worked for 3 hours. She added a very basic wildcard search function (issue #25), which is not perfect but works with simple queries, such as 'apple*'. 
 
 _week #4:_
+
 11.2. Tuukka, Saana and Kanerva worked for 5,75 hours on the week 4 assignment.
