@@ -54,4 +54,4 @@ _week #4:_
 
 11.2. Kanerva worked for 0,5 hours. She tried to fix the printing for issue #24, but did not succeed.
 
-12.12. Tuukka worked for 3.75 hours. Made the GUI to print snippets on their own lines, created option buttons for users for different search types which partially work, fixed problem with duplicate results.
+12.12. Tuukka worked for 5 hours. Made the GUI to print snippets on their own lines, created option buttons for users for different search types, fixed problem with duplicate results, fixed stem search, tried to fix wildcard search without success.
