@@ -61,3 +61,5 @@ _week #4:_
 15.2. Tuukka worked for 0.75 hours. Worked on wildcard search and keyerror.
 
 15.2. Kanerva worked for 3,5 hours. She fixed the tokenization of hyphenated words and started reconfiguring the wildcard search. She did not push wildcard modifications yet, because the changes are not working.
+
+15.2. Kanerva continued working for 1,5 hours. She shared her attempt of fixing the wildcard search in a separate file called wildcard_search_test. However, the function does not work properly yet and needs some work.
