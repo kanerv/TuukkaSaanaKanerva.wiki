@@ -56,4 +56,4 @@ _week #4:_
 
 12.2. Tuukka worked for 5 hours. Made the GUI to print snippets on their own lines, created option buttons for users for different search types, fixed problem with duplicate results, fixed stem search, tried to fix wildcard search without success.
 
-15.2. Saana worked for 3,5 hours. Worked on the looks of the user interface (issue #30), fixed case-sensitivity (issue #31), tried to fix the issue with hyphenated words and studied and tested the code.
+15.2. Saana worked for 4 hours. Worked on the looks of the user interface (issue #30), fixed case-sensitivity (issue #31), tried to fix the issue with hyphenated words, tried to make the program output something if the query doesn't match anything (issue #32), and studied and tested the code.
