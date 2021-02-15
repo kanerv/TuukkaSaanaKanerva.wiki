@@ -59,3 +59,5 @@ _week #4:_
 15.2. Saana worked for 4 hours. Worked on the looks of the user interface (issue #30), fixed case-sensitivity (issue #31), tried to fix the issue with hyphenated words, tried to make the program output something if the query doesn't match anything (issue #32), and studied and tested the code.
 
 15.2. Tuukka worked for 0.75 hours. Worked on wildcard search and keyerror.
+
+15.2. Kanerva worked for 3,5 hours. She fixed the tokenization of hyphenated words and started reconfiguring the wildcard search. She did not push wildcard modifications yet, because the changes are not working.
