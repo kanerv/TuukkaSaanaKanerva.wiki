@@ -66,4 +66,4 @@ _week #4:_
 
 16.2. Saana worked for 1 hour studying the changes and deleted some unnessecary code she tried yesterday without success.
 
-16.2. Tuukka worked for 1.5h. Cried helplessly while hugging his knees after trying to make the wildcard search to work as a function and fix the issue of slowness in wildcard search.
+16.2. Tuukka worked for 2h. Cried helplessly while hugging his knees after trying to make the wildcard search to work as a function and fix the issue of slowness in wildcard search.
