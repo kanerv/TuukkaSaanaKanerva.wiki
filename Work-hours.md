@@ -65,3 +65,5 @@ _week #4:_
 15.2. Kanerva continued working for 1,5 hours. She shared her attempt of fixing the wildcard search in a separate file called wildcard_search_test. However, the function does not work properly yet and needs some work.
 
 16.2. Saana worked for 1 hour studying the changes and deleted some unnessecary code she tried yesterday without success.
+
+16.2. Tuukka worked for 1.5h. Cried helplessly while hugging his knees after trying to make the wildcard search to work as a function and fix the issue of slowness in wildcard search.
