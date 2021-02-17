@@ -76,7 +76,7 @@ _week #4:_
 
 17.2. Kanerva worked for 0,25 hours. She deleted some dead code and added the regex to the week3 program so that the program prints correctly for hyphenated words as the week4 program does.
 
-17.2. Kanerva worked for 1 hour. She fixed a double printing issue (#28), added a line to the UI (#30), and added some documentation in the code.
+17.2. Kanerva worked for 1 hour. She tried to fix the double printing issue (#28), added a line to the UI (#30), and wrote some documentation in the code.
 
 _week #5:_
 
