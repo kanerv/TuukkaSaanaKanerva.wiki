@@ -78,5 +78,7 @@ _week #4:_
 
 17.2. Kanerva worked for 1 hour. She tried to fix the double printing issue (#28), added a line to the UI (#30), and wrote some documentation in the code.
 
+18.2. Tuukka worked 1 hour. Fixed double printing (#28) and almost fixed stem printing.
+
 _week #5:_
 
