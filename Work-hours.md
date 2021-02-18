@@ -82,3 +82,6 @@ _week #4:_
 
 _week #5:_
 
+18.2. Tuukka, Saana and kanerva worked for 5,5 hours on week 5 assignments; added an embedded plot to the search engine and planned the final project.
+
+
