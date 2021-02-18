@@ -84,4 +84,5 @@ _week #5:_
 
 18.2. Tuukka, Saana and kanerva worked for 5,5 hours on week 5 assignments; added an embedded plot to the search engine and planned the final project.
 
+18.2. Tuukka worked for 3.5 hours. #37 Created an app that retrieves URLs of all films on the Rotten Tomatoes 100 best films site and extracts critics consensuses from those URLs.
 
