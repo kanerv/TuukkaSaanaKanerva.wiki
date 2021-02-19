@@ -87,3 +87,5 @@ _week #5:_
 18.2. Tuukka worked for 3.5 hours. #37 Created an app that retrieves URLs of all films on the Rotten Tomatoes 100 best films site and extracts critics consensuses from those URLs.
 
 19.2. Tuukka worked 1 hour. #37 Added film titles, fixed printing of the consensuses and got them to match with the respective film names.
+
+19.2. Saana worked for 1 hour. Made small changes to hakukone.py and index.html according to Raul's bug fixes.
