@@ -93,3 +93,5 @@ _week #5:_
 21 & 22.2 Tuukka worked for 3 hours. Made scrapers that write the data on a file into a dictionary or a list, and created a search engine that reads the data from a file.
 
 22.2. Saana worked for 1 hour on week 5 assignment. Fixed the issue with Python crashing when doing searches and undid the changes on the plot files' names so the plot is visible on the UI again.
+
+22.2. Saana worked for 2 hours 20min. Studied the new code and fixed the issue of plots not refreshing in both week_5 assignment and the final project.
