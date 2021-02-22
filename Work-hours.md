@@ -95,3 +95,5 @@ _week #5:_
 22.2. Saana worked for 1 hour on week 5 assignment. Fixed the issue with Python crashing when doing searches and undid the changes on the plot files' names so the plot is visible on the UI again.
 
 22.2. Saana worked for 2 hours 20min. Studied the new code and fixed the issue of plots not refreshing in both week_5 assignment and the final project.
+
+22.2. Tuukka worked 1.75 hours. Integrated the flask app code into the RT search engine, tweaked the web interface, studied spaCy.
