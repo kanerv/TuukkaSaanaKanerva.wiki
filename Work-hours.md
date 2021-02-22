@@ -88,6 +88,8 @@ _week #5:_
 
 19.2. Tuukka worked 1 hour. #37 Added film titles, fixed printing of the consensuses and got them to match with the respective film names.
 
-19.2. Saana worked for 1 hour. Made small changes to hakukone.py and index.html according to Raul's bug fixes.
+19.2. Saana worked for 1 hour on week 5 assignment. Made small changes to hakukone.py and index.html according to Raul's bug fixes.
 
 21 & 22.2 Tuukka worked for 3 hours. Made scrapers that write the data on a file into a dictionary or a list, and created a search engine that reads the data from a file.
+
+22.2. Saana worked for 1 hour on week 5 assignment. Fixed the issue with Python crashing when doing searches and undid the changes on the plot files' names so the plot is visible on the UI again.
