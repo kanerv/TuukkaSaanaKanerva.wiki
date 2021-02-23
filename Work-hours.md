@@ -97,3 +97,5 @@ _week #5:_
 22.2. Saana worked for 2 hours 20min. Studied the new code and fixed the issue of plots not refreshing in both week_5 assignment and the final project.
 
 22.2. Tuukka worked 1.75 hours. Integrated the flask app code into the RT search engine, tweaked the web interface, studied spaCy.
+
+23.2. Kanerva worked for 2 hours. She added the plots to wildcard searches in the week5 assignment and studied the work done for the final project.
