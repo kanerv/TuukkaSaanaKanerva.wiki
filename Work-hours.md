@@ -98,4 +98,4 @@ _week #5:_
 
 22.2. Tuukka worked 1.75 hours. Integrated the flask app code into the RT search engine, tweaked the web interface, studied spaCy.
 
-23.2. Tuukka worked 4 hours. Tweaked the scraper, scraped 500 items for our data set, added pke extractor with TopicRank, added scatterplot for query, added scatterplot for themes, etc.
+23.2. Tuukka worked 4.25 hours. Tweaked the scraper, scraped 500 items for our data set, added pke extractor with TopicRank, added scatterplot for query, added scatterplot for themes, etc.
