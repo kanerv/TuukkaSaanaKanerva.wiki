@@ -98,4 +98,4 @@ _week #5:_
 
 22.2. Tuukka worked 1.75 hours. Integrated the flask app code into the RT search engine, tweaked the web interface, studied spaCy.
 
-23.2. Kanerva worked for 2 hours. She added the plots to wildcard searches in the week5 assignment and studied the work done for the final project.
+23.2. Tuukka worked 4 hours. Tweaked the scraper, scraped 500 items for our data set, added pke extractor with TopicRank, added scatterplot for query, added scatterplot for themes, etc.
