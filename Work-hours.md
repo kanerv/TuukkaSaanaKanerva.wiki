@@ -98,9 +98,9 @@ _week #5:_
 
 22.2. Tuukka worked 1.75 hours. Integrated the flask app code into the RT search engine, tweaked the web interface, studied spaCy.
 
-23.2. Kanerva worked for 2 hours. She added the plots into wildcard searches in week5 hakukone.py. She also studied the work done for the final project.
+23.2. Kanerva worked for 2 hours. She added the plots into wildcard search in week5 hakukone.py. She also studied the work done for the final project.
 
-23.2. Tuukka worked 5.25 hours. Tweaked the scraper, scraped 500 items for data set, added pke extractor, scatterplot for query, scatterplot for themes. Optimized app by deleting a redundant function and by changing vectorization so its only done once. Fixed themes duplicating.
+23.2. Tuukka worked 5.25 hours. Tweaked the scraper, scraped 500 items for data set, added pke extractor, scatterplot for query, scatterplot for themes. Optimized app by deleting a redundant function and by changing vectorization so it's only done once. Fixed themes duplicating.
 
 23.2. Saana worked for 2,5 hours. Studied the new code and tried to fix issue #43 of theme plot not refreshing without success.
 
