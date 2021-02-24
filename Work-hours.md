@@ -106,4 +106,4 @@ _week #5:_
 
 24.2. Kanerva worked for 2 hours on the final project. She cleaned the test_query function and separated the searching into its own function relevance_seach(). She also fixed the regex for wildcard matching and TfidfVectorizer.
 
-24.2 Tuukka worked 2.25 hours. Deleted some plots, changed scatterplot for themes into barplot. Made the UI more coherent. Studied jinja on how to keep newline breaks from python string without success.
+24.2 Tuukka worked 2.5 hours. Deleted some plots, changed scatterplot for themes into barplot. Made the UI more coherent. Studied jinja on how to keep newline breaks from python string without success.
