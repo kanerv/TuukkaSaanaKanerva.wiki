@@ -110,6 +110,8 @@ _week #5:_
 
 24.2 Kanerva worked for 3 hours on the final project. She studied spacy and made plots for tracking adjectives and verbs that appear in the matching documents. Sadly the results turned out to be less interesting than Kanerva hoped for.
 
+_week #6:_
+
 25.2. Tuukka worked 0.5 hours. Tweaked the UI.
 
 25.2. Tuukka, Saana and Kanerva worked for 2,5 hours on the final project. They added named entity highlighting and did some further planning.
