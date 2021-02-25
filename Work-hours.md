@@ -120,4 +120,4 @@ _week #6:_
 
 25.2. Kanerva worked for 1,5 hours on the final project. She edited adjective plots into pie charts (issue #49)
 
-25.2. Saana worked for 2 hours on the final project. Contributed mostly to issues #53 and #54 including changes in the UI and result printing.
+25.2. Saana worked for 2,5 hours on the final project. Contributed mostly to issues #53 and #54 including changes in the UI and result printing.
