@@ -121,3 +121,5 @@ _week #6:_
 25.2. Kanerva worked for 1,5 hours on the final project. She edited adjective plots into pie charts (issue #49)
 
 25.2. Saana worked for 2,5 hours on the final project. Contributed mostly to issues #53 and #54 including changes in the UI and result printing.
+
+26.2. Saana worked for 3,75 hours on the final project. Changed the looks of the UI, tried to figure out a third plot and fixed issue #57 by making an extra html template for searches that don't match any results.
