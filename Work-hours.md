@@ -126,4 +126,4 @@ _week #6:_
 
 27.2. Saana worked for 1,25 hours on the final project. Fixed issues #57 and #59 concerning the html page for no results found and the problem it caused with the wildcard search.
 
-27.2. Kanerva worked for 3 hours. She fixed the first UI view, cleaned the code (#57), and updated ab old line of code (#55). She also ran into issues of plots not refreshing and did a loooot of test printing to locate the problem. The issue (#60) remained unsolved.
+27.2. Kanerva worked for 3 hours on the final project. She fixed the first UI view, cleaned the code (#57), and updated ab old line of code (#55). She also ran into issues of plots not refreshing and did a loooot of test printing to locate the problem. The issue (#60) remained unsolved.
