@@ -124,4 +124,4 @@ _week #6:_
 
 26.2. Saana worked for 3,75 hours on the final project. Changed the looks of the UI, tried to figure out a third plot and fixed issue #57 by making an extra html template for searches that don't match any results.
 
-27.2. Saana worked for 1,25 hours on the final project. Fixed issues #57 and #59 concerning the html page for no results found and the problem if caused with the wildcard search.
+27.2. Saana worked for 1,25 hours on the final project. Fixed issues #57 and #59 concerning the html page for no results found and the problem it caused with the wildcard search.
