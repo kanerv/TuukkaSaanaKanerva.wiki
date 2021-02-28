@@ -132,4 +132,4 @@ _week #6:_
 
 28.2. Kanerva worked for 30mins on the final project. She tried to fix images in the UI (#53), but did not succeed. Instead, she added some emojis for illustration.
 
-28.2. Saana worked for 30mins on the final project. Added emoji to indexnoresults.html, studied the changes and tested the program.
+28.2. Saana worked for 1 hour on the final project. Added emoji to indexnoresults.html, fixed issue #58 of the program crashing if too many search results, studied the changes and tested the program.
