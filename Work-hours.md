@@ -137,3 +137,5 @@ _week #6:_
 1.3. Kanerva worked for 1,25 hours on the final project. She made the plots refresh correctly again (#60).
 
 1.3. Saana worked for 4 hours on the final project. Tried to figure out a plot from named entities but discarded the idea and added a distribution plot instead (#62). Also did some minor changes in the print formatting etc.
+
+1.3. Saana worked for 1 hour on the final project, experimenting with multiword search with no success.
