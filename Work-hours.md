@@ -140,4 +140,4 @@ _week #6:_
 
 1.3. Saana worked for 1 hour on the final project, experimenting with multiword search with no success.
 
-1.3. Tuukka worked 1h. Troubleshooted problem with titles not matching reviews. Tweaked scraper app and scraped RT again.
+1.3. Tuukka worked 1.5 hours. Troubleshooted problem with titles not matching reviews. Tweaked scraper app and scraped RT again.
