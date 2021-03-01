@@ -141,3 +141,5 @@ _week #6:_
 1.3. Saana worked for 1 hour on the final project, experimenting with multiword search with no success.
 
 1.3. Tuukka worked 3.75 hours. Troubleshooted problem with titles not matching reviews. Tweaked scraper app and scraped RT again.
+
+2.3. Kanerva worked for 2 hours on the final project. She created a PoS plot and turned the verb plot into a pie chart. She also cleaned out the code regarding multiword search and did some documenting in the final_project/README.md.
