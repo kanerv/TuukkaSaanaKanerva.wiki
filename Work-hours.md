@@ -148,4 +148,4 @@ _week #6:_
 
 2.3. Kanerva worked for 30mins on the final project. She adjusted the generate_adj_plot() function so that hyphens don't appear as adjectives in the plot (#55). She also rearranged the plots in UI (#62).
 
-2.3. Tuukka worked 1 hours. Tried to make the scraper work.
+2.3. Tuukka worked 1.5 hours. Tried to make the scraper work.
