@@ -143,3 +143,5 @@ _week #6:_
 1.3. Tuukka worked 3.75 hours. Troubleshooted problem with titles not matching reviews. Tweaked scraper app and scraped RT again.
 
 1.3. Kanerva worked for 2 hours on the final project. She created a PoS plot and turned the verb plot into a pie chart (#62). She also cleaned out the code regarding multiword search (#52) and did some documenting in the final_project/README.md (#56).
+
+2.3. Saana worked for 2 hours on the final project. Tested the program, removed the distribution plot, tried to align the plot table to the center of the webpage and cleaned the html code a bit.
