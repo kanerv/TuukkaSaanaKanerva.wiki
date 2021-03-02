@@ -146,4 +146,4 @@ _week #6:_
 
 2.3. Saana worked for 2 hours on the final project. Tested the program, removed the distribution plot, tried to align the plot table to the center of the webpage and cleaned the html code a bit.
 
-2.3. Kanerva worked for 15mins on the final project. She adjusted the generate_adj_plot() function so that hyphens don't appear as adjectives in the plot (#55).
+2.3. Kanerva worked for 30mins on the final project. She adjusted the generate_adj_plot() function so that hyphens don't appear as adjectives in the plot (#55). She also rearranged the plots in UI (#62).
