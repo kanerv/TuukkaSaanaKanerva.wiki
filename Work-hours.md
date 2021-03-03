@@ -151,3 +151,5 @@ _week #6:_
 2.3. Tuukka worked 2 hours. #63 Fixed the scrapers problem with syncing titles and reviews, scraped the 500 films again and added a "No review" message if the film has no critics consensus.
 
 3.3. Tuukka worked 0.5 hours. Wrote on README about the data and plots. Fine tuned the plots.
+
+3.3. Saana worked for 0,5 hours. Tested the program, found a little problem in the verb plot when the search result includes 10 verbs and tried fixing it with no success.
