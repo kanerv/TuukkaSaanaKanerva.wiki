@@ -153,3 +153,5 @@ _week #6:_
 3.3. Tuukka worked 0.5 hours. Wrote on README about the data and plots. Fine tuned the plots.
 
 3.3. Saana worked for 0,5 hours. Tested the program, found a little problem in the verb plot when the search result includes 10 verbs and tried fixing it with no success.
+
+3.3. Kanerva worked for 0,5 hours. She tried to locate the problem with verb plots and realized it was visible only when using Safari. On Firefox everything printed out nicely. She also added minor changes to prints.
