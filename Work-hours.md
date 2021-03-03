@@ -149,3 +149,5 @@ _week #6:_
 2.3. Kanerva worked for 30mins on the final project. She adjusted the generate_adj_plot() function so that hyphens don't appear as adjectives in the plot (#55). She also rearranged the plots in UI (#62).
 
 2.3. Tuukka worked 2 hours. #63 Fixed the scrapers problem with syncing titles and reviews, scraped the 500 films again and added a "No review" message if the film has no critics consensus.
+
+3.3. Tuukka worked 0.5 hours. Wrote on README about the data and plots. Fine tuned the plots.
