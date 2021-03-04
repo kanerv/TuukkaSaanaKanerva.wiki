@@ -160,4 +160,4 @@ _week #7:_
 
 4.4. Tuukka, Saana and Kanerva worked together for 1 hour doing retrospective on the course.
 
-4.4. Saana worked for 0,5 hour checking the html code of the templates and doing minor changes to make the templates more coherent.
+4.4. Saana worked for 1 hour checking the code and doing minor changes to make the documenting of the code and the templates more coherent.
