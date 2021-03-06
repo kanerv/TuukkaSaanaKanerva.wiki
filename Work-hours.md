@@ -161,3 +161,5 @@ _week #7:_
 4.4. Tuukka, Saana and Kanerva worked together for 1 hour doing retrospective on the course.
 
 4.4. Saana worked for 1 hour checking the code and doing minor changes to make the documenting of the code and the templates more coherent.
+
+5.4. Tuukka worked 0.5 hours. Tried debugging the "Other 0%" bug.
