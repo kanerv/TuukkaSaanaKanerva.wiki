@@ -158,8 +158,10 @@ _week #6:_
 
 _week #7:_
 
-4.4. Tuukka, Saana and Kanerva worked together for 1 hour doing retrospective on the course.
+4.3. Tuukka, Saana and Kanerva worked together for 1 hour doing retrospective on the course.
 
-4.4. Saana worked for 1 hour checking the code and doing minor changes to make the documenting of the code and the templates more coherent.
+4.3. Saana worked for 1 hour checking the code and doing minor changes to make the documenting of the code and the templates more coherent.
 
-5.4. Tuukka worked 0.5 hours. Tried debugging the "Other 0%" bug.
+5.3. Tuukka worked 0.5 hours. Tried debugging the "Other 0%" bug.
+
+6.3. Kanerva worked for 2,5 hours fixing the "Other 0% bud (#65). She fixed another bug, which coined problems to pie plot labels getting mixed when the number of different tags is high. She created a few possible solutions for others to judge.
