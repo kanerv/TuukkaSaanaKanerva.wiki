@@ -164,4 +164,4 @@ _week #7:_
 
 5.3. Tuukka worked 0.5 hours. Tried debugging the "Other 0%" bug.
 
-6.3. Kanerva worked for 2,5 hours fixing the "Other 0%" bud (#65). She fixed another bug, which coined problems to pie plot labels getting mixed when the number of different tags is high. She created a few possible solutions for others to judge.
+6.3. Kanerva worked for 2,5 hours fixing the "Other 0%" bug (#65). She fixed another bug, which coined problems to pie plot labels getting mixed when the number of different tags is high. She created a few possible solutions for others to judge.
