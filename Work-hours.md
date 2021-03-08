@@ -168,4 +168,4 @@ _week #7:_
 
 7.3. Kanerva worked for 1 hour. She realized that the verbs and adjectives were not ranked properly and fixed the problem. She also finalized the changes regarding the plotting problems (#65). She also deleted unnecessary import lines of unused modules and cleaned the code (#64).
 
-8.3. Saana worked for hour. Studied the changes, updated readme.md (#66) and tried to find out how to display absolute numbers of verbs and adjectives in the pie plots instead of percentages but didn't succeed yet.
+8.3. Saana worked for 1,5 hours. Studied the changes, updated readme.md (#66) and tried to find out how to display absolute numbers of verbs and adjectives in the pie plots instead of percentages but didn't succeed yet.
