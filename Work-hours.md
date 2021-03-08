@@ -167,3 +167,5 @@ _week #7:_
 6.3. Kanerva worked for 2,5 hours fixing the "Other 0%" bug (#65). She fixed another bug, which coined problems to pie plot labels getting mixed when the number of different tags is high. She created a few possible solutions for others to judge.
 
 7.3. Kanerva worked for 1 hour. She realized that the verbs and adjectives were not ranked properly and fixed the problem. She also finalized the changes regarding the plotting problems (#65). She also deleted unnecessary import lines of unused modules and cleaned the code (#64).
+
+8.3. Saana worked for hour. Studied the changes, updated readme.md (#66) and tried to find out how to display absolute numbers of verbs and adjectives in the pie plots instead of percentages but didn't succeed yet.
